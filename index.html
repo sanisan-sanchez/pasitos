@@ -380,16 +380,67 @@ a{color:var(--choco2);font-weight:700}
 .pasos2 .tx{flex:1;min-width:0}.pasos2 .tx b{display:block;font-size:16px;font-weight:800}.pasos2 .tx span{font-size:12.5px;font-weight:600;opacity:.8}
 .pasos2 .cu{font-size:11px;font-weight:800;padding:4px 9px;border-radius:99px;white-space:nowrap;background:#fffcf6;color:var(--choco)}.pasos2 .pr.desp .cu{background:#fffcf61f;color:#fffcf6cc}
 .hhero .hnota2{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;font-weight:600;line-height:1.4;opacity:.8;margin:14px 2px 16px}
+
+/* ===== whimsy ===== */
+:root{--rosa:#e6b3c3}
+.deco{position:absolute!important;inset:0;z-index:0!important;pointer-events:none;overflow:hidden;border-radius:inherit}
+.deco i{position:absolute;display:block;color:#fffcf6}.deco .spk svg,.deco .esp svg{display:block;width:100%;height:auto}
+.deco .spk{filter:drop-shadow(0 0 6px #fffcf6cc)}.deco .pol{width:3px;height:3px;border-radius:50%;background:#fffcf6;box-shadow:0 0 6px #fffcf6;opacity:.85}
+.hhero{--yt:300px}
+.tarj .cab2 h2,.camhoy h2,.semc h2{font-family:Letra,cursive;font-weight:400;font-size:29px;line-height:1.05}
+.lab2{font-size:11px;font-weight:800;letter-spacing:.07em;color:var(--soft);margin:16px 0 8px;text-transform:uppercase}.lab2::before{content:'✦ ';color:var(--rosa)}
+.ondas{height:10px;margin:14px 0 2px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='10'><path d='M0 5 Q10 0 20 5 T40 5' fill='none' stroke='%23d6c9b6' stroke-width='1.3'/></svg>") repeat-x}
+.chispa{display:inline-block;width:13px;height:13px;color:var(--rosa);vertical-align:-1px;margin-left:4px}.chispa svg{width:100%;height:100%}
+/* pastilla de fase en Hoy */
+.hfase{display:flex;align-items:center;gap:8px;background:#2b1f1638;text-shadow:0 1px 6px #0006;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #fffcf640;border-radius:99px;padding:4px 12px 4px 4px;color:#fff;font-size:13.5px;font-weight:800}
+.hfase span{width:30px;height:30px;border-radius:50%;background-size:cover;background-position:center;box-shadow:0 0 0 2px #fffcf6}
+.hhero .arr{justify-content:space-between;align-items:center}
+/* camino con medallones */
+.camhoy .pso{width:74px}.camhoy .pso i{width:46px;height:46px;background-size:cover;background-position:center;color:transparent;filter:grayscale(.55);opacity:.6;position:relative}
+.camhoy .pso.on i{filter:none;opacity:1;box-shadow:0 0 0 3px var(--choco)}.camhoy .pso.ya i{filter:none;opacity:1;box-shadow:0 0 0 3px var(--hoja)}
+.camhoy .pso span{text-align:center;line-height:1.15;font-size:11.5px}.camhoy .ln{margin-top:22px}
+.camhoy .pso b{position:absolute;right:-6px;top:-6px;width:15px;height:15px;color:var(--rosa);filter:drop-shadow(0 0 3px #fff)}.camhoy .pso b svg{width:100%;height:100%}
+/* fases */
+.fcard{background:var(--card);border-radius:24px;margin-bottom:12px;box-shadow:0 1px 3px #4b5a2c10;overflow:hidden}
+.fcard>summary{list-style:none;cursor:pointer}.fcard>summary::-webkit-details-marker{display:none}
+.fcab{position:relative;height:150px;background:linear-gradient(180deg,#2b1f1610,#2b1f16c0),var(--f) var(--p,50% 50%)/cover;color:#fffcf6;padding:14px 16px;display:flex;flex-direction:column;justify-content:flex-end}
+.fcab>*{position:relative;z-index:1}.fcab .chip{align-self:flex-start;background:#fffcf6}.fcab h2{font-family:Letra,cursive;font-weight:400;font-size:46px;line-height:1.05;margin:2px 0 0;color:#fffcf6}
+details.fcard:not([open]) .fcab{height:100px;background:linear-gradient(90deg,#2b1f16c0,#2b1f1626),var(--f) var(--p,50% 50%)/cover}details.fcard:not([open]) .fcab h2{font-size:36px}
+.fcab .fl2{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:22px;z-index:1}details.fcard[open] .fl2{display:none}
+.fcuerpo{padding:14px 16px 16px}.fcuerpo .dur{font-size:13.5px;color:var(--soft);font-weight:700}
+.fcuerpo ul.hace{margin:0}.fsem{display:flex;gap:5px}
+.fsem .d7 .ft{height:58px;border-radius:13px;font-size:11px}.fsem .d7 .l{font-size:9.5px}
+.irtests{display:block;width:100%;text-align:left;margin-top:12px;background:#f6f0e6;border-radius:14px;padding:11px 13px;font-size:13px;font-weight:600;color:var(--choco);line-height:1.4}
+/* entrenos */
+.segm{display:flex;background:var(--arena);border-radius:14px;padding:4px;margin-bottom:14px}.segm button{flex:1;padding:8px;border-radius:11px;font-weight:700;font-size:14px;color:var(--soft)}.segm button.on{background:var(--card);color:var(--choco);box-shadow:0 1px 3px #4b5a2c14}
+.ses{background:var(--card);border-radius:22px;margin-bottom:12px;box-shadow:0 1px 3px #4b5a2c10;overflow:hidden}
+.ses>summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px;cursor:pointer}.ses>summary::-webkit-details-marker{display:none}
+.ses .sf{width:54px;height:54px;border-radius:15px;background-size:cover;background-position:center;flex:none}
+.ses .st{flex:1;min-width:0}.ses .st small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.05em;color:var(--soft);text-transform:uppercase}.ses .st b{display:block;color:var(--choco);font-size:16px}.ses .st span{font-size:12.5px;color:var(--soft);font-weight:600}
+.ses .fl{color:var(--soft);transition:transform .2s}.ses[open] .fl{transform:rotate(90deg)}
+.ses.hoyses{box-shadow:0 0 0 2.5px var(--choco)}
+.ses .shero{position:relative;height:120px;background:linear-gradient(180deg,#2b1f1610,#2b1f16c4),url(luz.webp) 50% 45%/cover;color:#fffcf6;padding:12px 16px;display:flex;flex-direction:column;justify-content:flex-end}
+.ses .shero>*{position:relative;z-index:1}.ses .shero .chip{align-self:flex-start;background:#fffcf6}.ses .shero h3{font-family:Letra,cursive;font-weight:400;font-size:40px;line-height:1.05;margin:0}
+.ses .scuerpo{padding:10px 16px 16px}.ejl{counter-reset:ej}.ejl .bl{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--soft);text-transform:uppercase;margin:12px 0 2px}.ejl .bl::before{content:'✦ ';color:var(--rosa)}
+.ejl .ej{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}.ejl .ej span::before{counter-increment:ej;content:counter(ej);color:#a2958a;font-weight:800;margin-right:8px}.ejl .ej b{color:var(--choco);white-space:nowrap;text-align:right}
+.ses .aviso{background:var(--cielo);color:var(--cielo3);border-radius:14px;padding:10px 12px;font-size:13px;font-weight:700;margin:4px 0 10px}
+/* tests */
+.revs{display:flex;gap:6px}.rev{flex:1;text-align:center;padding:10px 4px;border-radius:16px;background:#f6f0e6;color:#a2958a}.rev small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}.rev b{display:block;font-size:16px;font-weight:800}.rev span{font-size:11px;font-weight:600}
+.rev.ya{background:var(--menta);color:var(--cielo3)}.rev.toca{background:var(--choco);color:#fff8f0}
+.tst{border-top:1px solid var(--line)}.tst>summary{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:11px 0;cursor:pointer}.tst>summary::-webkit-details-marker{display:none}
+.tst .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--choco);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}.tst .tt{flex:1}.tst .tt b{display:block;color:var(--choco);font-size:14.5px}.tst .tt small{font-size:12.5px;color:var(--soft);font-weight:600}
+.tst.tbloq .n{background:var(--arena);color:var(--soft)}.tst.tbloq .tt b{color:#a2958a}.tst .fl{color:var(--soft);transition:transform .2s}.tst[open] .fl{transform:rotate(90deg)}
+.tst ol{margin:0 0 12px 40px;padding:0;font-size:14px;line-height:1.5}.tst .meta{margin:0 0 12px 40px;font-size:13px;font-weight:700;color:var(--hoja)}
 </style>
 </head>
 <body>
 <main id="vista"></main>
 <nav id="tabs">
   <button data-tab="hoy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>Hoy</button>
-  <button data-tab="cal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Calendario</button>
+  <button data-tab="ent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>Entrenos</button>
   <button data-tab="fases"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Fases</button>
+  <button data-tab="tests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Tests</button>
   <button data-tab="guia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg>Guía</button>
-  <button data-tab="prog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16"/><path d="m5 15 4-4 3 3 7-7"/></svg>Progreso</button>
 </nav>
 <section id="sesion" class="full" hidden></section>
 <section id="carrera" class="full" hidden></section>
@@ -425,7 +476,7 @@ const fuerte=()=>S.debil==='derecha'?'izquierda':'derecha';
 const mmss=s=>{s=Math.max(0,Math.ceil(s));return Math.floor(s/60)+':'+pad(s%60)};
 
 const TIPOS={
- gym:{n:'Gimnasio',e:'🏋️‍♀️',f:'arbol',c:'#6b7f43',tx:'#fff'},
+ gym:{n:'Gimnasio',e:'🏋️‍♀️',f:'luz',c:'#6b7f43',tx:'#fff'},
  casa:{n:'Pie en casa',e:'🦶',f:'ovejas',c:'#b3c193',tx:'#30261f'},
  ruta:{n:'Ruta',e:'🥾',f:'botas',c:'#5b3a29',tx:'#fff'},
  paseo:{n:'Paseo',e:'🚶‍♀️',f:'hierba',c:'#c9a582',tx:'#30261f'},
@@ -557,10 +608,19 @@ function filaRegistro(r,borrar){
 
 /* ================= pestañas ================= */
 let TAB='hoy', calMes=new Date();calMes.setDate(1);
+const FFOTO={1:'arbol',2:'sendero',3:'cordero'},FPOS={1:'50% 45%',2:'50% 55%',3:'50% 55%'};
+const SPK=(c='currentColor')=>`<svg viewBox="0 0 24 24"><path fill="${c}" d="M12 0C12.8 8 16 11.2 24 12C16 12.8 12.8 16 12 24C11.2 16 8 12.8 0 12C8 11.2 11.2 8 12 0Z"/></svg>`;
+const ESPIRAL=`<svg viewBox="0 0 100 100" fill="none"><path d="M52.0,50.0 L52.6,50.4 L53.1,50.9 L53.5,51.6 L53.7,52.4 L53.8,53.3 L53.7,54.3 L53.3,55.3 L52.8,56.2 L52.0,57.1 L51.1,58.0 L49.9,58.6 L48.6,59.1 L47.1,59.4 L45.6,59.5 L43.9,59.2 L42.3,58.7 L40.6,57.9 L39.1,56.8 L37.7,55.4 L36.4,53.7 L35.4,51.8 L34.7,49.7 L34.3,47.4 L34.3,45.0 L34.6,42.6 L35.3,40.1 L36.4,37.7 L38.0,35.4 L39.9,33.4 L42.1,31.5 L44.7,30.0 L47.5,28.8 L50.6,28.1 L53.8,27.8 L57.1,28.0 L60.5,28.7 L63.8,29.9 L66.9,31.7 L69.8,33.9 L72.4,36.6 L74.7,39.7 L76.5,43.2 L77.8,47.0 L78.5,51.0 L78.7,55.2 L78.2,59.4 L77.1,63.7 L75.4,67.7 L73.0,71.6 L70.1,75.1 L66.6,78.3 L62.6,80.9 L58.2,83.0 L53.4,84.4 L48.4,85.1 L43.3,85.1 L38.1,84.4 L33.1,82.9 L28.2,80.6 L23.6,77.6 L19.5,73.9 L15.8,69.6 L12.8,64.7 L10.5,59.4 L9.0,53.7 L8.3,47.7 L8.4,41.7 L9.5,35.6 L11.4,29.7 L14.2,24.0 L17.9,18.7 L22.3,14.0 L27.5,9.9 L33.2,6.5 L39.5,3.9 L46.1,2.3 L53.0,1.7 L60.1,2.0 L67.0,3.4 L73.8,5.7 L80.3,9.1 L86.2,13.4 L91.6,18.6 L96.2,24.6 L99.9,31.3 L102.6,38.5 L104.3,46.1 L104.9,54.0 L104.4,61.9 L102.7,69.8 L99.9,77.4 L95.9,84.6 L90.9,91.3 L84.9,97.2 L78.1,102.2 L70.5,106.3 L62.4,109.2 L53.8,111.0 L45.0,111.5 L36.1,110.8 L27.4,108.7 L18.9,105.4 L10.9,100.8 L3.6,95.2 L-2.9,88.4 L-8.3,80.7 L-12.7,72.3 L-15.8,63.2 L-17.6,53.6 L-18.1,43.9 L-17.1,34.1 L-14.7,24.4 L-10.9,15.1 L-5.7,6.4 L0.7,-1.6 L8.2,-8.6 L16.8,-14.5 L26.1,-19.2 L36.2,-22.5 L46.7,-24.3 L57.4,-24.6 L68.1,-23.4 L78.7,-20.6 L88.8,-16.3 L98.3,-10.5 L106.9,-3.4 L114.4,4.9 L120.7,14.4 L125.7,24.7 L129.1,35.6 L131.0,47.1 L131.1,58.8 L129.6,70.4 L126.5,81.9 L121.6,92.8 L115.2,103.0 L107.4,112.2 L98.2,120.3 L87.9,127.0 L76.7,132.2 C97,142 107,107 89,102 C77,98 73,112 83,114" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>`;
+// destellos y espiral dibujados a mano (estilo "whimsy"); cada lista: [x%,y px desde abajo o arriba,tamaño,opacidad]
+function deco(tipo){
+ if(tipo==='hero')return `<div class="deco"><i class="esp" style="right:-6px;top:calc(var(--top) + 70px);width:118px;opacity:.5">${ESPIRAL}</i><i class="spk" style="left:63%;bottom:var(--yt);width:22px">${SPK()}</i><i class="spk" style="left:77%;bottom:calc(var(--yt) + 32px);width:11px;opacity:.9">${SPK()}</i><i class="spk" style="left:7%;bottom:calc(var(--yt) + 64px);width:9px;opacity:.8">${SPK()}</i><i class="pol" style="left:54%;bottom:calc(var(--yt) + 40px)"></i><i class="pol" style="left:84%;bottom:calc(var(--yt) + 92px)"></i><i class="pol" style="left:20%;bottom:calc(var(--yt) + 100px);width:2px;height:2px"></i></div>`;
+ return `<div class="deco"><i class="esp" style="right:-14px;top:-18px;width:100px;opacity:.55">${ESPIRAL}</i><i class="spk" style="right:56px;top:22px;width:16px">${SPK()}</i><i class="spk" style="right:30px;top:62px;width:8px;opacity:.85">${SPK()}</i><i class="pol" style="right:82px;top:52px"></i></div>`}
+
 function pinta(){
  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===TAB));
  const v=$('#vista');
- v.innerHTML=TAB==='hoy'?vHoy():TAB==='cal'?vCal():TAB==='fases'?vFases():TAB==='guia'?vGuia():vProg();
+ if(!['hoy','ent','fases','tests','guia'].includes(TAB))TAB='hoy';
+ v.innerHTML=TAB==='hoy'?vHoy():TAB==='ent'?vEntrenos():TAB==='fases'?vFases():TAB==='tests'?vTests():vGuia();
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{TAB=b.dataset.tab;pinta();window.scrollTo(0,0)}));
 
@@ -591,11 +651,11 @@ function vSemana(){
  return `<div class="tarj semc"><div class="cab2"><div><h2>${tit}</h2><div class="sub">${sub}</div></div><div class="flechas"><button class="redondo" data-act="semana" data-d="-1" ${w<=0?'disabled':''} aria-label="Semana anterior">${FLECHA}</button><button class="redondo" data-act="semana" data-d="1" style="transform:scaleX(-1)" ${w>=R.ult?'disabled':''} aria-label="Semana siguiente">${FLECHA}</button></div></div><div class="dias7">${tiles}</div>${det?`<div class="semdet">${det}</div>`:''}<p class="soft peq regla">Los días se pueden mover: la regla es no repetir gimnasio${S.fase===3?' ni carrera':''} en días seguidos.</p></div>`}
 const DURF={1:'suele durar 6–8',2:'suele durar unas 6',3:'plan de 8'};
 function vCamino(){
- const f=S.fase,F=FASES[f],R=rangoFase(),nom=['','Base','Rutas','Correr'];
+ const f=S.fase,F=FASES[f],R=rangoFase(),nom=['',FASES[1].n,FASES[2].n,FASES[3].n];
  const hechos=F.crit.filter(([k])=>S.criterios[k]).length,n=F.crit.length;
  const u=S.tests[S.tests.length-1],pt=u?new Date(deIso(u.fecha).getTime()+28*864e5):null;
  const prox=testToca()?'<b>hoy</b>':`el <b>${pt.getDate()} ${MESES[pt.getMonth()].slice(0,3)}</b>`;
- const paso=i=>`<div class="pso ${i===f?'on':i<f?'ya':''}"><i>${i<f?'✓':i}</i><span>${nom[i]}</span></div>`,ln=i=>`<div class="ln ${i<f?'ya':''}"></div>`;
+ const paso=i=>`<div class="pso ${i===f?'on':i<f?'ya':''}"><i style="background-image:url(${FFOTO[i]}.webp)">${i===f?`<b>${SPK()}</b>`:''}</i><span>${FASES[i].n}</span></div>`,ln=i=>`<div class="ln ${i<f?'ya':''}"></div>`;
  const todosTest=F.crit.every(([k])=>COMO[k].startsWith('Lo mide el test'));
  const filas=F.crit.map(([k,t])=>{const ok=!!S.criterios[k];return `<div class="crit2 ${ok?'ok':''}"><span class="m">${ok?'✓':''}</span><span class="t">${t}${todosTest?'':`<small>${COMO[k]}</small>`}</span></div>`}).join('');
  const titulo=f<3?`Para pasar a ${nom[f+1]} necesitas las ${n}:`:'Tu objetivo final:';
@@ -646,14 +706,14 @@ function vHoy(){
  const meta=f===3?2:3,hechos=diasGymSemana(),u=S.tests[S.tests.length-1];
  const gymExtra=!ayerGym&&hechos<meta?`<div class="dos"><button class="btn claro" data-act="empezar" data-tipo="gym">Hacer gimnasio hoy</button></div>`:'';
  const consejos='<button class="btn" data-act="verhoy">Ver consejos de ruta</button>';
- let foto='luz',eye='HOY TOCA',tit='',cuerpo='',esCorrer=false;
+ let foto='luz',eye='HOY TOCA',tit='',cuerpo='',esCorrer=false,yt=270;
  if(S.sesion){const s=S.sesion,hech=s.pasos.filter((x,i)=>hecho(x,s.h[i])).length;
   foto=s.tipo==='casa'?'ovejas':'luz';eye='ENTRENO A MEDIAS';tit=s.tipo==='casa'?'Pie en casa':'Gimnasio';
   cuerpo=fichas(`~${minutosPlan(s.pasos)} min`,`${hech} de ${s.pasos.length} hechos`,s.tipo==='casa'?'Barefoot o descalza':CAL_GYM)+`<button class="btn" data-act="seguir">Seguir entreno</button><div class="dos"><button class="btn claro" data-act="terminarYa">Terminar y guardar lo hecho</button></div>`;
  }else if(S.carrera){foto='cordero';eye='CARRERA EN MARCHA';tit='Correr';esCorrer=true;
   cuerpo=`<div class="res">Semana ${S.carrera.sem} de 8</div><button class="btn" data-act="verCarrera">Volver a la carrera</button>`;
  }else if(testToca()&&!hoyGym&&(!u||k==='gym')){
-  const dd=u?Math.floor((deIso(hoy())-deIso(u.fecha))/864e5):0;foto='sombra';tit=u?'Primero, el test':'Tu primer test';
+  const dd=u?Math.floor((deIso(hoy())-deIso(u.fecha))/864e5):0;foto='sombra';yt=440;tit=u?'Primero, el test':'Tu primer test';
   const svg=d=>`<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none">${d}</svg>`;
   const CAND=svg('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),INFO=svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>');
   cuerpo=`<div class="hsub">${u?'Han pasado '+dd+' días desde el último.':'Así sabrás de dónde partes.'}</div>`
@@ -661,13 +721,13 @@ function vHoy(){
    +(ayerGym?`<div class="pr desp"><span class="nc">2</span><div class="tx"><b>Descanso</b><span>Ayer entrenaste</span></div><span class="cu">Después</span></div>`
      :`<div class="pr desp"><span class="nc">${CAND}</span><div class="tx"><b>Entreno</b><span>~${minutosPlan(p)} min · ${p.length} ejercicios</span></div><span class="cu">Al terminar</span></div>`)+`</div>`
    +`<div class="hnota2">${INFO}<span>Va antes del entreno, con las piernas frescas: si lo haces después, el cansancio cambia los resultados.</span></div><button class="btn" data-act="test">Empezar test</button>`;
- }else if(hoyGym){foto='flores';eye='HOY';tit='¡Hecho!';
+ }else if(hoyGym){foto='flores';yt=185;eye='HOY';tit='¡Hecho!';
   cuerpo=`<div class="res">Hoy ya has entrenado 💚 Nunca dos días de gimnasio seguidos: el músculo y el tendón se hacen fuertes en el descanso.</div>`;
  }else if(hoyR.length&&k!=='gym'){const t0=hoyR.slice().sort((a,b)=>PRIO.indexOf(a.tipo)-PRIO.indexOf(b.tipo))[0].tipo;foto=(TIPOS[t0]||TIPOS.otro).f;eye='HOY';tit='¡Hecho!';
   cuerpo=`<div class="res">${hoyR.map(x=>`<b>${esc(x.titulo||x.nombre||(TIPOS[x.tipo]||TIPOS.otro).n)}</b> · ${esc(descRegistro(x))}`).join('<br>')}</div>`;
  }else if(k==='gym'&&ayerGym){foto='hierba';tit='Descanso activo';
   cuerpo=`<div class="res">Ayer entrenaste, y nunca dos días de gimnasio seguidos. Hoy: paseo 30–45 min, o descanso + pie en casa.</div><button class="btn" data-act="empezar" data-tipo="casa">Pie en casa · 10 min</button><div class="dos"><button class="btn claro" data-act="empezar" data-tipo="gym">Entrenar igualmente</button></div>`;
- }else if(k==='gym'){tit='Gimnasio';
+ }else if(k==='gym'){yt=300;tit='Gimnasio';
   cuerpo=fichas(`~${minutosPlan(p)} min`,`${p.length} ejercicios`,CAL_GYM)+`<button class="btn" data-act="empezar" data-tipo="gym">Empezar entreno</button><div class="dos"><button class="btn claro" data-act="empezar" data-tipo="justa">Voy justa · ~${minutosPlan(plan(f,'justa'))} min</button></div>`;
  }else if(k==='ruta'){const [d,q]=rutaHoy();foto='botas';tit='Ruta';cuerpo=fichas(d,q,'Merrell Moab 3')+consejos+gymExtra;
  }else if(k==='casa'){foto='ovejas';tit='Pie en casa';cuerpo=fichas('10 min','3 ejercicios','Barefoot o descalza')+'<button class="btn" data-act="empezar" data-tipo="casa">Empezar pie en casa</button>'+gymExtra;
@@ -675,7 +735,7 @@ function vHoy(){
  }else if(k==='correr'||k==='correrruta'){foto='cordero';tit=k==='correr'?'Correr':'Correr o ruta';esCorrer=true;
   cuerpo=fichasCorrer()+'<button class="btn" data-act="correr">Salir a correr</button>'+(k==='correrruta'?'<div class="dos"><button class="btn claro" data-act="verhoy">Ver consejos de ruta</button></div>':'');
  }else{foto='patos';tit='Descanso';cuerpo='<div class="res">Hoy no toca nada.</div>'+gymExtra}
- let h=`<div class="hhero grano" style="--f:url(${foto}.webp)"><div class="arr"><button class="redondo" data-act="ajustes" aria-label="Ajustes">${ENGRANAJE}</button></div><div class="eye">${eye}</div><h1 class="${tit.length>12?'largo':''}">${tit}</h1>${cuerpo}</div>`;
+ let h=`<div class="hhero grano" style="--f:url(${foto}.webp);--yt:${yt}px">${deco('hero')}<div class="arr"><button class="hfase" data-act="irfases"><span style="background-image:url(${FFOTO[f]}.webp)"></span>Fase ${f} · ${FASES[f].n}</button><button class="redondo" data-act="ajustes" aria-label="Ajustes">${ENGRANAJE}</button></div><div class="eye">${eye}</div><h1 class="${tit.length>12?'largo':''}">${tit}</h1>${cuerpo}</div>`;
  h+=vSemana();
  h+=vCamino();
  if(f===3&&!S.carrera&&!esCorrer){h+=`<div class="tarj"><span class="chip euca">🏃‍♀️ Correr · semana ${S.correrSemana} de 8</span><div class="soft peq" style="margin:8px 0 12px;font-weight:600">${textoSemana(S.correrSemana)} · ${carrerasSemanaPlan()} de 3 hechas</div><button class="btn" data-act="correr">Salir a correr</button></div>`}
@@ -684,10 +744,10 @@ function vHoy(){
  return h;
 }
 
-function vCal(){
+function vCal(dentro){
  const y=calMes.getFullYear(),m=calMes.getMonth();
  const prim=new Date(y,m,1),off=(prim.getDay()+6)%7,ndias=new Date(y,m+1,0).getDate();
- let h=`<div class="cab"><h1>Calendario</h1></div>
+ let h=`${dentro?'':'<div class="cab"><h1>Calendario</h1></div>'}
  <div class="mes"><button class="redondo" data-act="mes" data-d="-1">${FLECHA}</button><h2>${MESES[m]} ${y}</h2><button class="redondo" data-act="mes" data-d="1" style="transform:scaleX(-1)">${FLECHA}</button></div><div class="cal">`;
  DIAS.forEach(d=>h+=`<div class="ds">${d}</div>`);
  for(let i=0;i<off;i++)h+='<div class="cel fuera"></div>';
@@ -701,29 +761,28 @@ function vCal(){
 }
 
 const COMO={g1a:'Lo mide el test (dolor del día)',g1b:'Lo mide el test (tiempo de pie o caminando)',g1c:'Lo mide el test (elevaciones de talón)',g2a:'Lo ves en tus rutas',g2b:'Lo mide el test (elevaciones de talón)',g2c:'Lo mide el test (equilibrio)',g2d:'Lo mide el test (saltitos)',g2e:'Pregúntalo en la consulta',g3a:'Lo ves en el plan de correr',g3b:'Lo ves en tus rutas',g3c:'Lo mide el test (dolor del día)'};
+function semFase(n){const d=semanaTipo(n);return `<div class="fsem">${d.map(([k],i)=>{const libre=k==='descanso',tk=k==='correrruta'?'correr':k;return `<div class="d7 ${libre?'libre':''}"><span class="ft" ${libre?'':`style="--f:url(${(TIPOS[tk]||TIPOS.otro).f}.webp)"`}>${DIAS[i]}</span><span class="l">${CORTO[k]}</span></div>`}).join('')}</div>`}
+function proxTest(){const u=S.tests[S.tests.length-1];if(testToca())return 'hoy';const p=new Date(deIso(u.fecha).getTime()+28*864e5);return `el ${p.getDate()} ${MESES[p.getMonth()].slice(0,3)}`}
 function vFases(){
- const f=S.fase,F=FASES[f],hechos=F.crit.filter(([k])=>S.criterios[k]).length,todos=hechos===F.crit.length;
- const nom=['','Base','Rutas','Correr'];
+ const f=S.fase;
  let h=`<div class="cab"><h1>Fases</h1></div><div class="objetivos"><span>🎯 Que deje de doler el pie</span><span>🥾 Hacer rutas</span><span>🏃‍♀️ Correr un poquito</span></div>`;
- // el camino
- h+=`<div class="camino">${[1,2,3].map(n=>`<div class="paso3 ${n<f?'hecha':n===f?'pa':''}"><i>${n<f?'✓':n}</i><b>${nom[n]}</b><small>${n===f?'Estás aquí':n<f?'Hecha':['','','Sem. 8–14','Mes 3–4'][n]}</small></div>`).join('<span class="linea"></span>')}</div>`;
  h+=`<p class="soft peq" style="margin:2px 4px 14px;font-weight:600;line-height:1.45">No pasas de fase por fecha, sino cuando cumples todos los criterios. Las semanas son orientativas.</p>`;
- // fase actual
- h+=`<div class="fase actual"><div class="foto grano" style="background-image:url(${['','arbol','botas','cordero'][f]}.webp);background-position:${['','50% 45%','50% 62%','50% 55%'][f]}"></div><div class="num">Fase ${f} · ${F.sem}</div><h2>${F.n}</h2>
-  <div class="bloq">Qué haces en esta fase</div><ul class="hace">${F.c.map(x=>`<li>${x}</li>`).join('')}</ul>
-  <div class="bloq">${f===3?'Objetivo conseguido cuando…':'Paso a fase '+(f+1)+' cuando…'}</div>
-  <div class="avance"><div class="barra2"><i style="width:${Math.round(hechos/F.crit.length*100)}%"></i></div><b>${hechos} de ${F.crit.length}</b></div>`;
- F.crit.forEach(([k,t])=>{const ok=!!S.criterios[k],pi=pista(k);
-  h+=`<button class="crit ${ok?'ok':''}" data-act="crit" data-k="${k}"><span class="cb">${ok?'✓':''}</span><span class="tx">${t}<span class="pi ${pi&&pi.ok?'bien':''}">${pi?(pi.ok?'✓ ':'')+esc(pi.txt):COMO[k]}</span></span></button>`});
- h+=`<p class="soft peq" style="margin-top:10px;line-height:1.45">Toca cada uno cuando lo cumplas.</p>`;
- if(f<3&&todos)h+=`<button class="btn" style="margin-top:12px" data-act="subirfase">Pasar a la fase ${f+1} 🎉</button>`;
- if(f===3&&todos)h+=`<div class="tarj" style="margin-top:12px;background:var(--menta);text-align:center;box-shadow:none"><b style="font-size:18px">🎉 ¡Objetivo conseguido!</b><div class="soft peq">Gimnasio 2 días (fuerza para siempre).</div></div>`;
- if(f===3)h+=`<div class="tarj" style="background:var(--lima);box-shadow:none;margin-top:12px"><b>Plan de correr · semana ${S.correrSemana} de 8</b><div class="soft peq">${textoSemana(S.correrSemana)}</div></div>`;
- h+=`</div>`;
- // las otras fases, con su cabecera
- [1,2,3].filter(n=>n!==f).forEach(n=>{const G=FASES[n];
-  h+=`<details class="fase otra ${n<f?'pasada':''}"><summary><div class="foto grano" style="background-image:url(${['','arbol','botas','cordero'][n]}.webp);background-position:${['','50% 45%','50% 62%','50% 55%'][n]}"><span class="ver">${n<f?'Hecha':'Ver'}</span></div><div class="num">Fase ${n} · ${G.sem}</div><h2>${G.n}</h2></summary>
-   <div class="bloq">Qué haces en esta fase</div><ul class="hace">${G.c.map(x=>`<li>${x}</li>`).join('')}</ul><div class="bloq">${n===3?'Objetivo conseguido cuando…':'Paso a fase '+(n+1)+' cuando…'}</div><ul class="hace">${G.crit.map(([k,t])=>`<li>${t}</li>`).join('')}</ul></details>`});
+ [1,2,3].forEach(n=>{const F=FASES[n],act=n===f,hechos=F.crit.filter(([k])=>S.criterios[k]).length,todos=hechos===F.crit.length;
+  const est=act?'ahora':n<f?'hecha':'más adelante';
+  const cab=`<div class="fcab grano" style="--f:url(${FFOTO[n]}.webp);--p:${FPOS[n]}">${act?deco('card'):''}<span class="chip">Fase ${n} · ${est}</span><h2>${F.n}</h2>${act?'':'<span class="fl2">›</span>'}</div>`;
+  let c=`<div class="fcuerpo"><div class="dur">🗓 ${F.sem}</div><div class="lab2">En esta fase</div><ul class="hace">${F.c.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+  c+=`<div class="ondas"></div><div class="lab2">Tu semana tipo</div>${semFase(n)}<p class="soft peq" style="margin-top:8px;font-weight:600;line-height:1.45">${n===3?'Los días se pueden mover, la regla es no repetir gimnasio ni carrera en días seguidos.':'Nunca dos días de gimnasio seguidos: el músculo y el tendón se hacen fuertes en el descanso.'}</p>`;
+  c+=`<div class="ondas"></div><div class="lab2">${n===3?'Objetivo conseguido cuando…':`Para pasar a ${FASES[n+1].n} (${F.crit.length===3?'las 3':'las '+F.crit.length})`}</div>`;
+  if(act){c+=`<div class="avance"><div class="barra2"><i style="width:${Math.round(hechos/F.crit.length*100)}%"></i></div><b>${hechos} de ${F.crit.length}</b></div>`;
+   F.crit.forEach(([k,t])=>{const ok=!!S.criterios[k],pi=pista(k);c+=`<button class="crit ${ok?'ok':''}" data-act="crit" data-k="${k}"><span class="cb">${ok?'✓':''}</span><span class="tx">${t}<span class="pi ${pi&&pi.ok?'bien':''}">${pi?(pi.ok?'✓ ':'')+esc(pi.txt):COMO[k]}</span></span></button>`});
+   c+=`<p class="soft peq" style="margin-top:8px;line-height:1.45">Toca cada uno cuando lo cumplas.</p>`;
+   c+=`<button class="irtests" data-act="irtests">📏 Los del test se comprueban cada 4 semanas. El próximo: <b>${proxTest()}</b> · <b>Ver tests ›</b></button>`;
+   if(n<3&&todos)c+=`<button class="btn" style="margin-top:12px" data-act="subirfase">Pasar a la fase ${n+1} 🎉</button>`;
+   if(n===3&&todos)c+=`<div class="tarj" style="margin-top:12px;background:var(--menta);text-align:center;box-shadow:none"><b style="font-size:18px">🎉 ¡Objetivo conseguido!</b><div class="soft peq">Gimnasio 2 días (fuerza para siempre).</div></div>`;
+   if(n===3)c+=`<div class="tarj" style="background:var(--lima);box-shadow:none;margin-top:12px"><b>Plan de correr · semana ${S.correrSemana} de 8</b><div class="soft peq">${textoSemana(S.correrSemana)}</div></div>`;
+  }else c+=`<ul class="hace">${F.crit.map(([k,t])=>`<li>${t}</li>`).join('')}</ul>`;
+  c+=`</div>`;
+  h+=act?`<div class="fcard" id="fase-${n}">${cab}${c}</div>`:`<details class="fcard ${n<f?'pasada':''}" id="fase-${n}"><summary>${cab}</summary>${c}</details>`});
  return h;
 }
 
@@ -734,23 +793,68 @@ function vGuia(){
  let h=`<div class="cab"><h1>Guía</h1></div>`;
  const sem=[['L','🏋️‍♀️','Gimnasio','gym'],['M','🚶‍♀️','Paseo 30–45 min o descanso','walk'],['X','🏋️‍♀️','Gimnasio','gym'],['J','😌','Descanso + pie en casa','rest'],['V','🏋️‍♀️','Gimnasio','gym'],['S','🥾','Ruta (según fase)','route'],['D','😌','Descanso','rest']];
  const tit=t=>`<div class="peq" style="font-weight:800;color:var(--soft);text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">${t}</div>`;
- h+=sec('semana','hojas','Semana tipo',`<p class="peq" style="margin-bottom:10px;line-height:1.5">Nunca dos días de gimnasio seguidos: el músculo y el tendón se hacen fuertes en el descanso.</p><div class="gsem">${sem.map(([d,e,t,c])=>`<div class="gd ${c}"><b>${d}</b><span>${e}</span><small>${t}</small></div>`).join('')}</div><p class="peq soft" style="margin-top:10px;line-height:1.5"><b>En fase 3:</b> Lun gimnasio · Mar correr · Jue correr · Vie gimnasio · Sáb correr o ruta. Los días se pueden mover, la regla es no repetir gimnasio ni carrera en días seguidos.</p>`);
- const prog=[['Bici estática o elíptica','20–30 min','20 min','25–30 min, algún tramo más intenso','Solo los días que no corres, 15–20 min'],['Elevación de talón de pie','3 × 15','Dos piernas, 3 × 15. Al final, una serie extra con la pierna débil sola','Una pierna, 3 × 10–15 cada una. Empieza por la débil','Una pierna con mancuerna o en multipower, 3 × 10–12'],['Elevación de talón sentada (sóleo)','3 × 15','Peso ligero, 3 × 15','Más peso, 3 × 12–15','Pesado, 3 × 10–12'],['“Pie corto” o cúpula','3 × 10 (5 s)','Sentada','De pie','A una pierna'],['Toalla con los dedos','2 × 1 min','✔','✔','✔'],['Equilibrio a una pierna','3 × 30 s','Suelo firme, ojos abiertos','Sobre un cojín o bosu, o con ojos cerrados','Cojín + lanzar una pelota contra la pared'],['Prensa de piernas','3 × 10–12','✔','✔','✔'],['Hip thrust o puente de glúteo','3 × 12','✔','✔','✔'],['Abductores (máquina o goma)','3 × 15','✔','✔','✔'],['Curl femoral','3 × 12','✔','Lo sustituye el peso muerto rumano','—'],['Subir a un cajón (step-up)','3 × 10/pierna','—','✔','✔'],['Zancada estática (split squat)','3 × 8/pierna','—','✔ (sustituye a la prensa si te apetece, o haz las dos)','✔'],['Peso muerto rumano con mancuernas','3 × 10','—','✔','✔'],['Saltitos (pogo hops)','3 × 20','—','—','Semanas 1–2: dos piernas, 3 × 20 · Semanas 3–4: dos piernas, 3 × 30 · Después: una pierna, 3 × 10–15']];
- h+=sec('sesion','luz','Sesión de gimnasio',`<p class="peq" style="margin-bottom:8px;line-height:1.5">Unos 60 min, en 3 bloques:</p><ol class="gol"><li><b>Cardio sin impacto</b> · 20–30 min.</li><li><b>Pie y gemelo (ejercicios de la fisio)</b> · 15 min · prioridad.</li><li><b>Fuerza de piernas</b> · 20–25 min. Descanso de 1–1,5 min entre series. El peso debe permitirte hacer todas las repeticiones bien, con las 2 últimas costando.</li></ol><div class="tips"><div>⭐ Si un día vas justa, haz este bloque y el cardio, y salta la fuerza. Si la fisio te mandó ejercicios distintos, usa los suyos en lugar de estos (o dímelos y actualizo la app).</div></div>${tit('Cómo cambia en cada fase')}${prog.map(r=>`<div class="pej"><div class="pejt"><b>${r[0]}</b><span>${r[1]}</span></div>${[2,3,4].map(k=>`<div class="pf ${k-1===f?'tu':''}"><i>F${k-1}</i><span>${r[k]}</span></div>`).join('')}</div>`).join('')}`);
  const rutas=[[1,'semanas 1–4','1 h','< 150 m','Pista o camino ancho, llano'],[1,'semanas 5–8','1–1,5 h','< 250 m','Pista o camino ancho'],[2,'semanas 9–10','1,5–2 h','250–400 m','Sendero sencillo'],[2,'semanas 11–12','2–2,5 h','400–500 m','Sendero con algo de piedra'],[2,'semanas 13–14','2,5–3 h','500–700 m','Sendero variado']];
  h+=sec('rutas','sendero','Rutas',`<p class="peq" style="margin-bottom:8px;line-height:1.5">Con tus Merrell Moab 3. <b>Sube una sola cosa cada vez:</b> o más tiempo, o más desnivel, o terreno más difícil.</p><table class="gt"><tr><th>Fase</th><th>Duración</th><th>Desnivel</th><th>Terreno</th></tr>${rutas.map(r=>`<tr class="${r[0]===f?'tu':''}"><td><b>${r[0]}</b> · ${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('')}<tr class="${f===3?'tu':''}"><td><b>3</b></td><td colspan="3">Libre, siempre que al día siguiente estés bien</td></tr></table><div class="tips"><div>🎒 <b>Bastones</b> en las bajadas: quitan mucha carga a pies y rodillas.</div><div>👟 <b>Nudo heel lock</b> en los cordones para que el talón no baile.</div><div>🧦 <b>Calcetín de montaña</b> sin costuras gruesas.</div><div>⏸️ <b>Paradas cortas cada hora</b>: siéntate y descarga los pies 5 min.</div></div>`,false);
  h+=sec('correr','cordero','Volver a correr',`<p class="peq" style="margin-bottom:8px;line-height:1.5">Solo cuando cumplas los criterios de la fase 2 <b>y</b> tengas el visto bueno médico. 3 días por semana, nunca seguidos.</p><table class="gt"><tr><th>Semana</th><th>Cada sesión</th><th>Total trotando</th></tr>${[1,2,3,4,5,6,7,8].map(n=>`<tr class="${f===3&&n===S.correrSemana?'tu':''}"><td><b>${n}</b></td><td>${textoSemana(n)}</td><td>${totalSemana(n)}</td></tr>`).join('')}</table>${tit('Reglas al correr')}<div class="tips" style="margin-top:0"><div>🗣️ Trote <b>muy suave</b>: tienes que poder hablar.</div><div>🌳 Mejor tierra o parque que asfalto al principio.</div><div>🚶‍♀️ 5 min andando rápido antes y después (la app ya los incluye).</div><div>👣 Pasos cortos y ligeros, sin “taconear” fuerte.</div></div>${tit('Si duele…')}<div class="tips" style="margin-top:0"><div>🟢 Dolor ≤ 3/10 que se pasa al día siguiente → sigue.</div><div>🟡 Dolor 4–5/10 o peor al día siguiente → repite la semana.</div><div>🔴 Dolor que no se va o que empeora → para y consulta a la fisio.</div></div>`);
- h+=sec('peso','arbol','Cómo subir la carga',`<ol class="gol"><li>Empieza con un peso con el que hagas el número más bajo de repeticiones (por ejemplo 10 en “10–12”).</li><li>Cada sesión intenta hacer 1 repetición más.</li><li>Cuando hagas el número más alto (12) en todas las series <b>2 sesiones seguidas</b>, sube un poco el peso y vuelve a 10.</li><li>Si un día estás cansada o con dolor, repite el peso anterior. No pasa nada.</li></ol><p class="peq soft" style="margin-top:6px">El peso de cada máquina se guarda solo en el entreno.</p>`);
+ h+=sec('peso','hojas','Cómo subir la carga',`<ol class="gol"><li>Empieza con un peso con el que hagas el número más bajo de repeticiones (por ejemplo 10 en “10–12”).</li><li>Cada sesión intenta hacer 1 repetición más.</li><li>Cuando hagas el número más alto (12) en todas las series <b>2 sesiones seguidas</b>, sube un poco el peso y vuelve a 10.</li><li>Si un día estás cansada o con dolor, repite el peso anterior. No pasa nada.</li></ol><p class="peq soft" style="margin-top:6px">El peso de cada máquina se guarda solo en el entreno.</p>`);
  h+=sec('casa','ovejas','Días sin gimnasio',`<p class="peq" style="line-height:1.5">El jueves (o cuando te venga bien) haz en casa: pie corto 3 × 10 + toalla 2 × 1 min + equilibrio 3 × 30 s. Son 10 minutos, delante de la tele.</p><button class="btn claro" style="background:var(--arena);margin-top:10px" data-act="empezar" data-tipo="casa">Empezar pie en casa</button>`);
  h+=sec('dolor','nenufar','La regla del dolor',`<div class="luz g"><b>🟢 0–3 / 10</b>Durante el ejercicio y al día siguiente igual o mejor. Sigue adelante.</div><div class="luz a"><b>🟡 4–5 / 10</b>O al día siguiente estás peor. Baja la carga o repite la semana anterior.</div><div class="luz r"><b>🔴 6+ / 10</b>O dolor agudo y localizado. Para ese ejercicio y coméntalo con la fisio.</div><p class="peq" style="margin-top:10px;line-height:1.5"><b>🚨 Consulta antes de la siguiente revisión si:</b> el dolor empeora de una semana a otra, aparece un dolor en un punto concreto de un hueso, notas hormigueo o adormecimiento, o hinchazón que no baja.</p>`);
  h+=sec('reglas','flores','Reglas de oro (soy hiperlaxa)',`<ul class="gol"><li><b>Nunca bloquear las rodillas</b> (ni los codos) al estirar. Siempre un pelín dobladas.</li><li><b>Lento y controlado</b>, sobre todo al bajar. El control vale más que el peso.</li><li><b>Fuerza antes que estiramientos.</b> Estirar suave, nunca forzar el rango: ya soy flexible de sobra.</li><li><b>Empezar siempre por la pierna débil</b> en los ejercicios a una pierna, y con la fuerte hacer las mismas repeticiones.</li><li><b>Constancia > intensidad.</b> 3 días a la semana durante meses ganan a 5 días durante dos semanas.</li><li><b>Descanso y sueño</b> también son entrenamiento.</li></ul>`);
  h+=sec('calzado','botas','Qué zapato para cada cosa',`<table class="gt"><tr><th>Actividad</th><th>Zapato</th></tr><tr><td>Día a día (sentada)</td><td>Mis barefoot ✔️</td></tr><tr><td>Días de estar mucho de pie</td><td>Zapato con algo de amortiguación y un poco de tacón ancho</td></tr><tr><td>Gimnasio: cardio</td><td>Zapatilla deportiva con amortiguación y estable (no barefoot)</td></tr><tr><td>Gimnasio: fuerza y ejercicios del pie</td><td>Barefoot o descalza ✔️</td></tr><tr><td>Rutas</td><td>Merrell Moab 3 ✔️</td></tr><tr><td>Correr (fase 3)</td><td>Neutra, drop 5–10 mm, horma ancha. De tu guía de zapatos: Topo Athletic Phantom 3 / Ultrafly 5, Brooks Ghost 16 / 17, New Balance 880, Hoka Clifton 10 (de mujer)</td></tr></table>`);
  h+=sec('medico','lirio','Rehabilitación y traumatólogo',`${tit('Al empezar la rehabilitación').replace('margin:14px','margin:0')}${chk('m1','Decir que soy hiperlaxa')}${chk('m2','Contar lo del gemelo débil')}${chk('m3','Enseñar esta hoja de ruta')}${chk('m4','Pedir ejercicios para casa')}${tit('Preguntas para el traumatólogo (tras las 20 sesiones)')}${chk('q1','¿Por qué un gemelo tiene menos músculo?')}${chk('q2','Hiperlaxitud, periostitis, Aquiles: ¿relación?')}${chk('q3','¿Necesito plantillas? ¿Las cubre la pública?')}${chk('q4','¿Estudio de la pisada por la pública o privado?')}${chk('q5','¿Me das el visto bueno para empezar a correr?')}`);
- h+=sec('tests','agua','Tests para medir mi progreso',`<p class="peq" style="line-height:1.5;margin-bottom:6px">Hazlos el primer día y luego cada 4 semanas.</p><ol class="gol"><li><b>Elevaciones de talón a una pierna.</b> Meta: 20–25 por pierna y poca diferencia entre las dos.</li><li><b>Tiempo de pie o caminando sin dolor.</b> Meta: que vaya subiendo en cada revisión.</li><li><b>Equilibrio a una pierna.</b> Meta: 30 s o más con cada pierna.</li><li><b>Dolor medio del día (0–10).</b> Meta: 0–2.</li><li><b>Saltitos a una pierna</b> (desde fase 2). Meta: sin dolor en las dos.</li></ol><button class="btn claro" style="background:var(--cielo);color:var(--cielo3);margin-top:10px" data-act="test">Hacer test</button>`);
  h+=`<p class="soft peq" style="text-align:center;margin:16px 10px 0;line-height:1.5">Esta guía es orientativa y no sustituye a tu fisio ni a tu traumatólogo: si te dicen algo distinto, manda lo que digan ellos. 💛</p>`;
  return h;
 }
 
+let ENTV='prox';
+function vEntrenos(){
+ let h=`<div class="cab"><h1>Entrenos</h1></div><div class="segm"><button class="${ENTV==='prox'?'on':''}" data-act="entv" data-v="prox">Próximos</button><button class="${ENTV==='cal'?'on':''}" data-act="entv" data-v="cal">Calendario</button></div>`;
+ return h+(ENTV==='cal'?vCal(true):vProximos())}
+function listaEj(p){let h='<div class="ejl">',b='';p.forEach(q=>{if(q.b!==b){b=q.b;h+=`<div class="bl">${BLOQUE[b]}</div>`}h+=`<div class="ej"><span>${q.n}</span><b>${dosis(q)}</b></div>`});return h+'</div>'}
+function vProximos(){
+ const f=S.fase,p=plan(f,'gym'),min=minutosPlan(p),u=S.tests[S.tests.length-1];
+ const ptest=u?iso(new Date(deIso(u.fecha).getTime()+28*864e5)):hoy();
+ const hoyGym=regsDia(hoy()).some(esGym),kHoy=semanaTipo(f)[(new Date().getDay()+6)%7][0];
+ const dias=[];let testPuesto=false;
+ for(let i=0;i<21&&dias.length<6;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);const fi=iso(d),k=semanaTipo(f)[(d.getDay()+6)%7][0];
+  const esHoy=i===0,sesHoy=esHoy&&(S.sesion||hoyGym);
+  if(k!=='gym'&&!sesHoy)continue;
+  let test=false;if(!testPuesto&&fi>=ptest){test=true;testPuesto=true}
+  dias.push({d,fi,esHoy,test})}
+ let h='';
+ dias.forEach(x=>{const fecha=x.esHoy?`Hoy · ${DIASL[x.d.getDay()]} ${x.d.getDate()}`:`${DIASL[x.d.getDay()]} ${x.d.getDate()} ${MESES[x.d.getMonth()].slice(0,3)}`;
+  if(x.esHoy){let acc;
+   if(S.sesion){const s=S.sesion,hech=s.pasos.filter((q,i)=>hecho(q,s.h[i])).length;acc=`<div class="aviso" style="background:var(--arena);color:var(--choco)">Entreno a medias: ${hech} de ${s.pasos.length} hechos.</div><button class="btn" data-act="seguir">Seguir entreno</button>`}
+   else if(hoyGym)acc=`<div class="aviso">✓ Hoy ya has entrenado 💚</div>`;
+   else if(testToca())acc=`<div class="aviso">📏 Primero el test (5 min): el entreno se abre al terminar.</div><button class="btn" data-act="test">Empezar test</button>`;
+   else acc=`<button class="btn" data-act="empezar" data-tipo="gym">Empezar entreno</button><div class="dos"><button class="btn claro" style="background:var(--arena)" data-act="empezar" data-tipo="justa">Voy justa · ~${minutosPlan(plan(f,'justa'))} min</button></div>`;
+   h+=`<div class="ses hoyses"><div class="shero grano">${deco('card')}<span class="chip">${fecha}</span><h3>Gimnasio</h3></div><div class="scuerpo"><div class="soft peq" style="font-weight:600">~${min} min · ${p.length} ejercicios · en este orden:</div>${listaEj(p)}<div style="height:12px"></div>${acc}</div></div>`;
+  }else h+=`<details class="ses"><summary><span class="sf" style="background-image:url(luz.webp)"></span><div class="st"><small>${fecha}</small><b>${x.test?'Test + gimnasio':'Gimnasio'}</b><span>${x.test?'Primero el test (5 min), luego ':''}~${min} min · ${p.length} ejercicios</span></div><span class="fl">›</span></summary><div class="scuerpo" style="padding-top:0">${listaEj(p)}</div></details>`});
+ if(kHoy!=='gym'&&!S.sesion&&!hoyGym)h=`<p class="soft peq" style="margin:-4px 4px 12px;font-weight:600">Hoy no toca gimnasio. Estos son tus próximos:</p>`+h;
+ h+=`<details class="guia" id="g-sesion"><summary><span class="gi" style="background-image:url(hojas.webp)"></span><span style="flex:1"><b>Cómo es la sesión</b></span><span class="fl">›</span></summary><div class="gc">${(()=>{const tit=t=>`<div class="peq" style="font-weight:800;color:var(--soft);text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px">${t}</div>`;const prog=[['Bici estática o elíptica','20–30 min','20 min','25–30 min, algún tramo más intenso','Solo los días que no corres, 15–20 min'],['Elevación de talón de pie','3 × 15','Dos piernas, 3 × 15. Al final, una serie extra con la pierna débil sola','Una pierna, 3 × 10–15 cada una. Empieza por la débil','Una pierna con mancuerna o en multipower, 3 × 10–12'],['Elevación de talón sentada (sóleo)','3 × 15','Peso ligero, 3 × 15','Más peso, 3 × 12–15','Pesado, 3 × 10–12'],['“Pie corto” o cúpula','3 × 10 (5 s)','Sentada','De pie','A una pierna'],['Toalla con los dedos','2 × 1 min','✔','✔','✔'],['Equilibrio a una pierna','3 × 30 s','Suelo firme, ojos abiertos','Sobre un cojín o bosu, o con ojos cerrados','Cojín + lanzar una pelota contra la pared'],['Prensa de piernas','3 × 10–12','✔','✔','✔'],['Hip thrust o puente de glúteo','3 × 12','✔','✔','✔'],['Abductores (máquina o goma)','3 × 15','✔','✔','✔'],['Curl femoral','3 × 12','✔','Lo sustituye el peso muerto rumano','—'],['Subir a un cajón (step-up)','3 × 10/pierna','—','✔','✔'],['Zancada estática (split squat)','3 × 8/pierna','—','✔ (sustituye a la prensa si te apetece, o haz las dos)','✔'],['Peso muerto rumano con mancuernas','3 × 10','—','✔','✔'],['Saltitos (pogo hops)','3 × 20','—','—','Semanas 1–2: dos piernas, 3 × 20 · Semanas 3–4: dos piernas, 3 × 30 · Después: una pierna, 3 × 10–15']];return `<p class="peq" style="margin-bottom:8px;line-height:1.5">Unos 60 min, en 3 bloques:</p><ol class="gol"><li><b>Cardio sin impacto</b> · 20–30 min.</li><li><b>Pie y gemelo (ejercicios de la fisio)</b> · 15 min · prioridad.</li><li><b>Fuerza de piernas</b> · 20–25 min. Descanso de 1–1,5 min entre series. El peso debe permitirte hacer todas las repeticiones bien, con las 2 últimas costando.</li></ol><div class="tips"><div>⭐ Si un día vas justa, haz este bloque y el cardio, y salta la fuerza. Si la fisio te mandó ejercicios distintos, usa los suyos en lugar de estos (o dímelos y actualizo la app).</div></div>${tit('Cómo cambia en cada fase')}${prog.map(r=>`<div class="pej"><div class="pejt"><b>${r[0]}</b><span>${r[1]}</span></div>${[2,3,4].map(k=>`<div class="pf ${k-1===f?'tu':''}"><i>F${k-1}</i><span>${r[k]}</span></div>`).join('')}</div>`).join('')}`})()}</div></details>`;
+ return h}
+const TESTS_INFO=[
+ ['Elevaciones de talón a una pierna',['Descalza, de pie sobre una pierna, yemas de los dedos en la pared.','Sube lo más alto que puedas y baja, a ritmo constante (1 subida cada 2 s).','Cuenta cuántas haces hasta que ya no puedas subir tan alto como al principio.','Repite con la otra pierna. Apunta las dos.'],'Meta: 20–25 por pierna y poca diferencia entre las dos.',1],
+ ['Tiempo de pie o caminando sin dolor',['Cuánto tiempo estás de pie o caminando antes de que empiece a doler la planta. Aproximado vale (por ejemplo, “unas 2 h”).'],'Meta: que vaya subiendo en cada revisión.',1],
+ ['Equilibrio a una pierna',['Descalza, brazos cruzados, sobre una pierna. Cuenta los segundos hasta que apoyes el otro pie o te agarres. Máximo 60 s. Cada pierna.'],'Meta: 30 s o más con cada pierna.',1],
+ ['Dolor medio del día (0–10)',['Cómo de molesto ha estado el pie en un día normal de esa semana. 0 = nada, 10 = el peor dolor posible.'],'Meta: 0–2.',1],
+ ['Saltitos a una pierna',['10 saltitos pequeños seguidos sobre cada pierna. ¿Duele? Sí o no.'],'Meta: sin dolor en las dos.',2]];
+function vTests(){
+ const T=S.tests,u=T[T.length-1],f=S.fase;
+ const sig=u?new Date(deIso(u.fecha).getTime()+28*864e5):new Date(),toca=testToca();
+ const fc=d=>`${d.getDate()} ${MESES[d.getMonth()].slice(0,3)}`,mas=(d,n)=>new Date(d.getTime()+n*28*864e5);
+ let h=`<div class="cab"><h1>Tests</h1></div><p class="soft" style="margin:-8px 4px 14px;font-weight:600;line-height:1.45">Hazlos el primer día y luego cada 4 semanas.</p>`;
+ let revs='';
+ if(u)revs+=`<div class="rev ya"><small>Revisión ${T.length}</small><b>✓ ${fc(deIso(u.fecha))}</b><span>Hecha</span></div>`;
+ revs+=`<div class="rev ${toca?'toca':''}"><small>${toca?'':'🔒 '}Revisión ${T.length+1}</small><b>${toca?'Hoy':fc(sig)}</b><span>${toca?'Toca ahora':'Faltan '+Math.ceil((sig-deIso(hoy()))/864e5)+' días'}</span></div>`;
+ revs+=`<div class="rev"><small>🔒 Revisión ${T.length+2}</small><b>${fc(toca?mas(deIso(hoy()),1):mas(sig,1))}</b><span>&nbsp;</span></div>`;
+ if(!u)revs+=`<div class="rev"><small>🔒 Revisión 3</small><b>${fc(mas(deIso(hoy()),2))}</b><span>&nbsp;</span></div>`;
+ h+=`<div class="tarj"><div class="cab2"><h2>Cuándo toca</h2></div><div class="revs">${revs}</div><div style="height:12px"></div>${toca?'<button class="btn" data-act="test">Empezar test</button>':'<button class="btn claro" style="background:var(--arena)" data-act="test">Hacer el test ahora igualmente</button>'}</div>`;
+ h+=`<div class="tarj"><div class="cab2"><div><h2>Qué se mide</h2><div class="sub">Pulsa uno para ver cómo se hace</div></div></div>${TESTS_INFO.map(([t,pasos,meta,desde],i)=>{const bl=f<desde;return `<details class="tst ${bl?'tbloq':''}"><summary><span class="n">${bl?'🔒':i+1}</span><div class="tt"><b>${t}</b><small>${bl?'Desde la fase '+desde+' · ':''}${meta}</small></div><span class="fl">›</span></summary><ol>${pasos.map(x=>`<li>${x}</li>`).join('')}</ol><div class="meta">${meta}</div></details>`}).join('')}</div>`;
+ h+=`<div class="tarj"><div class="cab2"><h2>Tus resultados</h2></div>`;
+ if(T.length){h+=`<div class="soft peq" style="font-weight:600">Elevaciones de talón a una pierna · meta: 20–25 con cada pierna</div><div class="grafica">${grafica(T)}</div><div class="leyenda" style="margin-top:6px"><span><i class="pt" style="background:#5b3a29"></i>Débil (${S.debil})</span><span><i class="pt" style="background:#c9a582"></i>Fuerte</span></div><table class="tests" style="margin-top:12px"><tr><th>Fecha</th><th>Talón D/F</th><th>De pie</th><th>Equil.</th><th>Dolor</th></tr>${T.slice().reverse().map(t=>`<tr><td>${fc(deIso(t.fecha))}</td><td>${t.td} / ${t.tf}</td><td>${t.pie} min</td><td>${t.eqd}/${t.eqf} s</td><td>${chipDolor(t.dolor)}</td></tr>`).join('')}</table>`}
+ else h+=`<div class="soft peq" style="font-weight:600">Aquí irá saliendo cada revisión comparada con la anterior.</div>`;
+ return h+`</div>`}
 function vProg(){
  const T=S.tests;
  let h=`<div class="cab"><h1>Progreso</h1></div>`;
@@ -1046,6 +1150,8 @@ document.addEventListener('click',e=>{
   case 'ajustes':abreAjustes();break;
   case 'salirAjustes':cierraAjustes();break;
   case 'irfases':TAB='fases';pinta();window.scrollTo(0,0);break;
+  case 'irtests':TAB='tests';pinta();window.scrollTo(0,0);break;
+  case 'entv':ENTV=b.dataset.v;pinta();break;
   case 'irguia':TAB='guia';pinta();window.scrollTo(0,0);break;
   case 'guiaruta':cierraHoja();TAB='guia';pinta();setTimeout(()=>{const d=$('#g-rutas');if(d){d.open=true;d.scrollIntoView({behavior:'smooth'})}},50);break;
   case 'empezar':empezar(b.dataset.tipo);break;
