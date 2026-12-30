@@ -373,6 +373,13 @@ a{color:var(--choco2);font-weight:700}
 .crit2.ok .m{background:var(--hoja);border-color:var(--hoja);color:#fff;display:grid;place-items:center;font-size:11px;font-weight:800}
 .crit2 .t{font-size:13.5px;line-height:1.35;font-weight:600;color:var(--choco)}.crit2.ok .t{color:#6a6155}.crit2 small{display:block;color:var(--soft);font-size:12px;font-weight:600}
 .camhoy .pie{font-size:12.5px;color:var(--soft);font-weight:600;margin:10px 2px 0;line-height:1.4}.camhoy .pie b{color:var(--choco)}
+.hhero .hsub{font-size:16px;font-weight:700;opacity:.95;margin:2px 0 16px}
+.pasos2{background:#fffcf626;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #fffcf640;border-radius:20px;padding:4px 14px}
+.pasos2 .pr{display:flex;align-items:center;gap:12px;padding:10px 0}.pasos2 .pr+.pr{border-top:1px solid #fffcf62e}.pasos2 .pr.desp{opacity:.85}
+.pasos2 .nc{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:14px;background:#fffcf6;color:var(--choco)}.pasos2 .pr.desp .nc{background:#fffcf633;color:#fff}
+.pasos2 .tx{flex:1;min-width:0}.pasos2 .tx b{display:block;font-size:16px;font-weight:800}.pasos2 .tx span{font-size:12.5px;font-weight:600;opacity:.8}
+.pasos2 .cu{font-size:11px;font-weight:800;padding:4px 9px;border-radius:99px;white-space:nowrap;background:#fffcf6;color:var(--choco)}.pasos2 .pr.desp .cu{background:#fffcf61f;color:#fffcf6cc}
+.hhero .hnota2{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;font-weight:600;line-height:1.4;opacity:.8;margin:14px 2px 16px}
 </style>
 </head>
 <body>
@@ -647,9 +654,13 @@ function vHoy(){
   cuerpo=`<div class="res">Semana ${S.carrera.sem} de 8</div><button class="btn" data-act="verCarrera">Volver a la carrera</button>`;
  }else if(testToca()&&!hoyGym&&(!u||k==='gym')){
   const dd=u?Math.floor((deIso(hoy())-deIso(u.fecha))/864e5):0;foto='sombra';tit=u?'Primero, el test':'Tu primer test';
-  cuerpo=fichas(ayerGym?'5 min':`5 + ~${minutosPlan(p)} min`,ayerGym?'Test':`Test + ${p.length} ejercicios`,ayerGym?'—':CAL_GYM)
-   +`<div class="res" style="margin:0 0 6px">${u?'Han pasado '+dd+' días desde el último. ':'Así sabrás de dónde partes. '}Va antes del entreno, con las piernas frescas: si lo haces después, el cansancio cambia los resultados.</div>`
-   +`<div class="orden"><div class="o1"><i>1</i><b>Test</b><small>5 min</small></div><span></span><div class="o2"><i>🔒</i><b>${ayerGym?'Descanso':'Entreno'}</b><small>${ayerGym?'después':'se abre al terminar'}</small></div></div><button class="btn" data-act="test">Empezar test</button>`;
+  const svg=d=>`<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none">${d}</svg>`;
+  const CAND=svg('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),INFO=svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>');
+  cuerpo=`<div class="hsub">${u?'Han pasado '+dd+' días desde el último.':'Así sabrás de dónde partes.'}</div>`
+   +`<div class="pasos2"><div class="pr"><span class="nc">1</span><div class="tx"><b>Test</b><span>5 min</span></div><span class="cu">Ahora</span></div>`
+   +(ayerGym?`<div class="pr desp"><span class="nc">2</span><div class="tx"><b>Descanso</b><span>Ayer entrenaste</span></div><span class="cu">Después</span></div>`
+     :`<div class="pr desp"><span class="nc">${CAND}</span><div class="tx"><b>Entreno</b><span>~${minutosPlan(p)} min · ${p.length} ejercicios</span></div><span class="cu">Al terminar</span></div>`)+`</div>`
+   +`<div class="hnota2">${INFO}<span>Va antes del entreno, con las piernas frescas: si lo haces después, el cansancio cambia los resultados.</span></div><button class="btn" data-act="test">Empezar test</button>`;
  }else if(hoyGym){foto='flores';eye='HOY';tit='¡Hecho!';
   cuerpo=`<div class="res">Hoy ya has entrenado 💚 Nunca dos días de gimnasio seguidos: el músculo y el tendón se hacen fuertes en el descanso.</div>`;
  }else if(hoyR.length&&k!=='gym'){const t0=hoyR.slice().sort((a,b)=>PRIO.indexOf(a.tipo)-PRIO.indexOf(b.tipo))[0].tipo;foto=(TIPOS[t0]||TIPOS.otro).f;eye='HOY';tit='¡Hecho!';
