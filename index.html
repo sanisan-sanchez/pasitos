@@ -458,6 +458,23 @@ details.fcard:not([open]) .fcab{height:100px;background:linear-gradient(90deg,#2
 .hhero .htit{display:flex;align-items:center;gap:14px;margin-top:auto}.hhero .htit .eye{margin-top:0}.hhero .htit .dep{box-shadow:0 6px 18px #0003}
 .hhero .htit h1{font-size:54px}.hhero .htit h1.largo{font-size:40px}
 .ses .shero{background:var(--gymc,#d9967a)}.ses .shero .htit{display:flex;align-items:center;gap:12px}.ses .shero .htit .dep{background:#fffcf633!important;color:#fff}
+
+/* zapatos */
+.zap .zcab{display:flex;align-items:flex-start;gap:10px;justify-content:space-between;margin-bottom:6px}.zap h2{font-family:Letra,cursive;font-weight:400;font-size:30px;line-height:1.1;margin:0}
+.zap .sub{font-size:13px;color:var(--soft);font-weight:600}
+.zap .zchip{background:var(--rosa2);flex:none;margin-top:6px}
+.zfalta{box-shadow:0 0 0 2px var(--rosa2),0 1px 3px #4b5a2c10}
+.zlab{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin:12px 0 2px}
+.zfila{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-top:1px solid var(--line)}.zlab+.zfila{border-top:0}
+.zfila b{font-size:15px}.zfila small{display:block;font-size:13px;color:var(--soft);line-height:1.35;margin-top:1px}.zfila>div{flex:1;min-width:0}
+.zok{width:22px;height:22px;border-radius:50%;background:var(--menta);color:var(--hoja);display:grid;place-items:center;font-size:12px;font-weight:800;flex:none;margin-top:1px}
+.zpt{width:22px;height:22px;display:grid;place-items:center;color:var(--rosa);font-size:14px;flex:none}
+.zprec{font-size:12.5px;font-weight:800;color:var(--choco);background:var(--amar2);border-radius:99px;padding:1px 7px;white-space:nowrap}
+.zver{flex:none;font-size:13px;font-weight:800;color:var(--choco);background:var(--arena);border-radius:99px;padding:5px 10px;text-decoration:none;margin-top:1px}
+.zmas{margin-top:10px;font-size:13.5px}.zmas summary{font-weight:700;color:var(--choco);cursor:pointer}.zmas p{margin-top:6px;color:var(--soft);line-height:1.45}
+.zpend{margin-top:10px;font-size:13px;color:var(--soft);font-weight:600}
+#tabs button{font-size:10px;min-width:0}
+.zav{background:var(--amar2);color:#9a7a1c}
 </style>
 </head>
 <body>
@@ -467,6 +484,7 @@ details.fcard:not([open]) .fcab{height:100px;background:linear-gradient(90deg,#2
   <button data-tab="ent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>Entrenos</button>
   <button data-tab="fases"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Fases</button>
   <button data-tab="tests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></svg>Tests</button>
+  <button data-tab="zap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17.5v-3.2c0-.8.5-1.5 1.2-1.8L7 11V6h4c.2 1.5 1.5 2.5 3 2.5l2.4 3 3.6 1.3c.9.3 1.5 1.2 1.5 2.2v2.5z"/><path d="M2.5 17.5h19M10 9.5l1.5-1M11.5 12l1.5-1"/></svg>Zapatos</button>
   <button data-tab="guia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/></svg>Guía</button>
 </nav>
 <section id="sesion" class="full" hidden></section>
@@ -661,8 +679,8 @@ function deco(tipo){
 function pinta(){
  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.tab===TAB));
  const v=$('#vista');
- if(!['hoy','ent','fases','tests','guia'].includes(TAB))TAB='hoy';
- v.innerHTML=TAB==='hoy'?vHoy():TAB==='ent'?vEntrenos():TAB==='fases'?vFases():TAB==='tests'?vTests():vGuia();
+ if(!['hoy','ent','fases','tests','zap','guia'].includes(TAB))TAB='hoy';
+ v.innerHTML=TAB==='hoy'?vHoy():TAB==='ent'?vEntrenos():TAB==='fases'?vFases():TAB==='tests'?vTests():TAB==='zap'?vZapatos():vGuia();
 }
 document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{TAB=b.dataset.tab;pinta();window.scrollTo(0,0)}));
 
@@ -824,6 +842,33 @@ function vFases(){
  return h;
 }
 
+/* ================= zapatos =================
+   Se actualiza por chat: lo que la usuaria tiene, lo que le falta e ideas con pinta de calle. */
+const ZAP=[
+ {t:'Muchas horas de pie',sub:'Planes largos, ciudad, conciertos y festivales',falta:true,tiene:[],
+  ideas:[['New Balance 574 de mujer','~100 €','Clásica de calle, firme y estable. Si hay ancho D, mejor','https://www.newbalance.es/es/pd/574/W574V2_LI-FTW-801965.html'],
+         ['Skechers Arch Fit Arcade','80 €','Soporte de arco y 2,5 cm de tacón. Solo ancho normal: que no apriete los dedos','https://www.skechers.es/mujer/calzado/zapatillas/zapatillas-casual/arch-fit-arcade--%C2%A0cord-classic/190057_NVY.html'],
+         ['Hoka Transport','~150 €','Hecha para andar por la ciudad, estable','']]},
+ {t:'Día a día, sentada',tiene:[['Barefoot Victoria','Para andar más de media hora, mejor otras']]},
+ {t:'Gimnasio',tiene:[['New Balance FuelCell Propel v4','Cardio: elíptica, bici o cinta'],['Barefoot o descalza','Fuerza, ejercicios del pie y yoga']]},
+ {t:'Rutas y caminatas',tiene:[['Merrell Moab 3','']]},
+ {t:'Correr',sub:'Cuando toque volver',tiene:[['New Balance FuelCell Propel v4','Asfalto'],['Salomon Ultra Flow','Campo. No para estar horas de pie']],
+  cambio:'Neutra, drop 5–10 mm, horma ancha. De tu guía: Topo Athletic Phantom 3 / Ultrafly 5, Brooks Ghost 16 / 17, New Balance 880, Hoka Clifton 10 (de mujer)'},
+ {t:'Fiesta',tiene:[['Botas cowboy y de caña alta','Solo ratos cortos: punta estrecha y tacón',1]],pend:'Aún sin ideas. Para festivales, las de muchas horas de pie.'}
+];
+function vZapatos(){
+ const OK='<span class="zok">✓</span>';
+ let h=`<div class="cab"><h1>Zapatos</h1></div>`;
+ ZAP.forEach(z=>{
+  h+=`<div class="tarj zap ${z.falta?'zfalta':''}"><div class="zcab"><div><h2>${z.t}</h2>${z.sub?`<div class="sub">${z.sub}</div>`:''}</div>${z.falta?'<span class="chip zchip">Te falta</span>':''}</div>`;
+  if(z.tiene.length)h+=`<div class="zlab">Las tienes</div>`+z.tiene.map(([n,d,av])=>`<div class="zfila">${av?'<span class="zok zav">!</span>':OK}<div><b>${n}</b>${d?`<small>${d}</small>`:''}</div></div>`).join('');
+  if(z.ideas)h+=`<div class="zlab">Ideas</div>`+z.ideas.map(([n,p,d,u])=>`<div class="zfila zidea"><span class="zpt">✦</span><div><b>${n}</b> <span class="zprec">${p}</span><small>${d}</small></div>${u?`<a class="zver" href="${u}" target="_blank" rel="noopener">Ver ›</a>`:''}</div>`).join('');
+  if(z.cambio)h+=`<details class="zmas"><summary>Cuando toque cambiarlas</summary><p>${z.cambio}</p></details>`;
+  if(z.pend)h+=`<p class="zpend">${z.pend}</p>`;
+  h+=`</div>`});
+ h+=`<details class="guia"><summary><span style="flex:1"><b>Qué tiene que tener</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Puntera ancha.</li><li>Amortiguación moderada y más bien firme.</li><li>Base ancha y estable.</li><li>Un poco de tacón: 4–8 mm de diferencia talón-punta, para descargar el gemelo.</li><li>Suela que no se doble por la mitad, pero sí en la zona de los dedos.</li><li>Mejor con plantilla extraíble.</li></ol></div></details>`;
+ h+=`<details class="guia"><summary><span style="flex:1"><b>Cómo probarlos en la tienda</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Por la tarde, con el pie más hinchado.</li><li>Un dedo de espacio delante del dedo más largo.</li><li>Retuércelos con las manos: si se doblan como un trapo, no valen para muchas horas.</li></ol></div></details>`;
+ return h}
 function vGuia(){
  const f=S.fase;
  const sec=(id,ic,t,cuerpo,abierto)=>`<details class="guia" ${abierto?'open':''} id="g-${id}"><summary><span class="gi" style="background-image:url(${ic}.webp)"></span><span style="flex:1"><b>${t}</b></span><span class="fl">›</span></summary><div class="gc">${cuerpo}</div></details>`;
@@ -838,7 +883,6 @@ function vGuia(){
  h+=sec('casa','ovejas','Días sin gimnasio',`<p class="peq" style="line-height:1.5">El jueves (o cuando te venga bien) haz en casa: pie corto 3 × 10 + toalla 2 × 1 min + equilibrio 3 × 30 s. Son 10 minutos, delante de la tele.</p><button class="btn claro" style="background:var(--arena);margin-top:10px" data-act="empezar" data-tipo="casa">Empezar pie en casa</button>`);
  h+=sec('dolor','nenufar','La regla del dolor',`<div class="luz g"><b>🟢 0–3 / 10</b>Durante el ejercicio y al día siguiente igual o mejor. Sigue adelante.</div><div class="luz a"><b>🟡 4–5 / 10</b>O al día siguiente estás peor. Baja la carga o repite la semana anterior.</div><div class="luz r"><b>🔴 6+ / 10</b>O dolor agudo y localizado. Para ese ejercicio y coméntalo con la fisio.</div><p class="peq" style="margin-top:10px;line-height:1.5"><b>🚨 Consulta antes de la siguiente revisión si:</b> el dolor empeora de una semana a otra, aparece un dolor en un punto concreto de un hueso, notas hormigueo o adormecimiento, o hinchazón que no baja.</p>`);
  h+=sec('reglas','flores','Reglas de oro (soy hiperlaxa)',`<ul class="gol"><li><b>Nunca bloquear las rodillas</b> (ni los codos) al estirar. Siempre un pelín dobladas.</li><li><b>Lento y controlado</b>, sobre todo al bajar. El control vale más que el peso.</li><li><b>Fuerza antes que estiramientos.</b> Estirar suave, nunca forzar el rango: ya soy flexible de sobra.</li><li><b>Empezar siempre por la pierna débil</b> en los ejercicios a una pierna, y con la fuerte hacer las mismas repeticiones.</li><li><b>Constancia > intensidad.</b> 3 días a la semana durante meses ganan a 5 días durante dos semanas.</li><li><b>Descanso y sueño</b> también son entrenamiento.</li></ul>`);
- h+=sec('calzado','botas','Qué zapato para cada cosa',`<table class="gt"><tr><th>Actividad</th><th>Zapato</th></tr><tr><td>Día a día (sentada)</td><td>Mis barefoot ✔️</td></tr><tr><td>Días de estar mucho de pie</td><td>Zapato con algo de amortiguación y un poco de tacón ancho</td></tr><tr><td>Gimnasio: cardio</td><td>Zapatilla deportiva con amortiguación y estable (no barefoot)</td></tr><tr><td>Gimnasio: fuerza y ejercicios del pie</td><td>Barefoot o descalza ✔️</td></tr><tr><td>Rutas</td><td>Merrell Moab 3 ✔️</td></tr><tr><td>Correr (fase 3)</td><td>Neutra, drop 5–10 mm, horma ancha. De tu guía de zapatos: Topo Athletic Phantom 3 / Ultrafly 5, Brooks Ghost 16 / 17, New Balance 880, Hoka Clifton 10 (de mujer)</td></tr></table>`);
  h+=sec('medico','lirio','Rehabilitación y traumatólogo',`${tit('Al empezar la rehabilitación').replace('margin:14px','margin:0')}${chk('m1','Decir que soy hiperlaxa')}${chk('m2','Contar lo del gemelo débil')}${chk('m3','Enseñar esta hoja de ruta')}${chk('m4','Pedir ejercicios para casa')}${tit('Preguntas para el traumatólogo (tras las 20 sesiones)')}${chk('q1','¿Por qué un gemelo tiene menos músculo?')}${chk('q2','Hiperlaxitud, periostitis, Aquiles: ¿relación?')}${chk('q3','¿Necesito plantillas? ¿Las cubre la pública?')}${chk('q4','¿Estudio de la pisada por la pública o privado?')}${chk('q5','¿Me das el visto bueno para empezar a correr?')}`);
  h+=`<p class="soft peq" style="text-align:center;margin:16px 10px 0;line-height:1.5">Esta guía es orientativa y no sustituye a tu fisio ni a tu traumatólogo: si te dicen algo distinto, manda lo que digan ellos. 💛</p>`;
  return h;
