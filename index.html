@@ -475,6 +475,19 @@ details.fcard:not([open]) .fcab{height:100px;background:linear-gradient(90deg,#2
 .zpend{margin-top:10px;font-size:13px;color:var(--soft);font-weight:600}
 #tabs button{font-size:10px;min-width:0}
 .zav{background:var(--amar2);color:#9a7a1c}
+
+/* zapatos con foto */
+.zsec{margin:18px 0 6px}.zsec h2{font-family:Letra,cursive;font-weight:400;font-size:34px;line-height:1.1;color:var(--choco);margin:0 2px}
+.zsec .sub{font-size:13px;color:var(--soft);font-weight:600;margin:2px 2px 12px}
+.zsec.zrosa{background:var(--rosa2);border-radius:26px;padding:12px 12px 14px;margin-top:10px}
+.zg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.zc{display:block;background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 1px 3px #4b5a2c14;color:inherit;text-decoration:none}
+.zft{position:relative;aspect-ratio:1/1;background:#fff;display:grid;place-items:center}.zft img{width:88%;height:88%;object-fit:contain}
+.zft span{display:none}.zft.zsin{background:var(--arena)}.zft.zsin span{display:block;color:#a2958a;font-size:12px;font-weight:700;text-align:center;line-height:1.4}
+.ztx{padding:10px 12px 13px}.ztx b{display:block;font-size:14.5px;line-height:1.2}
+.zpr,.zok2,.zav2{display:inline-block;margin:6px 0 4px;font-size:12.5px;font-weight:800;border-radius:99px;padding:2px 9px}
+.zpr{background:var(--amar2);color:var(--choco)}.zok2{background:var(--menta);color:var(--hoja)}.zav2{background:var(--amar2);color:#9a7a1c}
+.ztx small{display:block;font-size:12.5px;color:var(--soft);line-height:1.3}.ztx em{display:block;font-style:normal;font-size:12px;font-weight:800;color:var(--choco);margin-top:7px}
 </style>
 </head>
 <body>
@@ -843,29 +856,35 @@ function vFases(){
 }
 
 /* ================= zapatos =================
-   Se actualiza por chat: lo que la usuaria tiene, lo que le falta e ideas con pinta de calle. */
-const ZAP=[
- {t:'Muchas horas de pie',sub:'Planes largos, ciudad, conciertos y festivales',falta:true,tiene:[],
-  ideas:[['New Balance 574 de mujer','~100 €','Clásica de calle, firme y estable. Si hay ancho D, mejor','https://www.newbalance.es/es/pd/574/W574V2_LI-FTW-801965.html'],
-         ['Skechers Arch Fit Arcade','80 €','Soporte de arco y 2,5 cm de tacón. Solo ancho normal: que no apriete los dedos','https://www.skechers.es/mujer/calzado/zapatillas/zapatillas-casual/arch-fit-arcade--%C2%A0cord-classic/190057_NVY.html'],
-         ['Hoka Transport','~150 €','Hecha para andar por la ciudad, estable','']]},
- {t:'Día a día, sentada',tiene:[['Barefoot Victoria','Para andar más de media hora, mejor otras']]},
- {t:'Gimnasio',tiene:[['New Balance FuelCell Propel v4','Cardio: elíptica, bici o cinta'],['Barefoot o descalza','Fuerza, ejercicios del pie y yoga']]},
- {t:'Rutas y caminatas',tiene:[['Merrell Moab 3','']]},
- {t:'Correr',sub:'Cuando toque volver',tiene:[['New Balance FuelCell Propel v4','Asfalto'],['Salomon Ultra Flow','Campo. No para estar horas de pie']],
-  cambio:'Neutra, drop 5–10 mm, horma ancha. De tu guía: Topo Athletic Phantom 3 / Ultrafly 5, Brooks Ghost 16 / 17, New Balance 880, Hoka Clifton 10 (de mujer)'},
- {t:'Fiesta',tiene:[['Botas cowboy y de caña alta','Solo ratos cortos: punta estrecha y tacón',1]],pend:'Aún sin ideas. Para festivales, las de muchas horas de pie.'}
-];
+   Se actualiza por chat. Fotos enlazadas a la tienda (no se guardan en el repo). */
+const BC='https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/500x500/products/';
+const ZAP={
+ falta:{t:'Para tu día a día',sub:'Trabajo, conciertos, festivales y ciudad, sin acabar muerta de pies',items:[
+  {n:'Camper Runner Up',p:'~130 €',d:'Piel, plantilla extraíble y suela ligera. Para el trabajo y la ciudad',f:'https://cloud.camper.com/is/image/JGVzaG9wMDNtYmlnZ3JleSQ=/K200508-041_L.jpg',u:'https://www.camper.com/es_ES/mujer/zapatos/runner/camper-runner_up-K200508-041'},
+  {n:'New Balance 574',p:'~100 €',d:'Clásica de calle, firme y estable. Para todo',f:'https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/433562/variant/68c1980d573a8c3bdd076088/images/2f786e76-ac6a-4cde-9ddc-8353d7b6975c/433562-0250-001.jpg',u:'https://www.newbalance.es/es/pd/574/W574V2_LI-FTW-801965.html'},
+  {n:'Skechers Arch Fit Arcade',p:'80 €',d:'Soporte de arco y 2,5 cm de tacón. Para pasear mucho rato',f:'https://images.skechers.com/image;width=800%2Cformat=auto/190057_NVY_DS_HERO_LG',u:'https://www.skechers.es/mujer/calzado/zapatillas/zapatillas-casual/arch-fit-arcade--%C2%A0cord-classic/190057_NVY.html'},
+  {n:'Fluchos Bruni',p:'~75–90 €',d:'Mocasín de piel con 2 cm de tacón. Para ir más arreglada',f:'https://fluchos.es/cdn/shop/files/unnamed_65a73333-18ef-44bb-832c-8539256bad8d.jpg?v=1783044872',u:'https://fluchos.com/products/bruni-f0804-mocasin-azul'},
+  {n:'Hoka Transport 2',p:'~150 €',d:'La más cómoda para festivales: muchas horas de pie',f:BC+'85686/473786/HOK3400_1000_1__53947.1769422928.jpg',u:'https://www.sportsshoes.com/es-es/product/hok3400/hoka-transport-2-zapatillas-para-mujer---ss26'}]},
+ tienes:{t:'Las tienes',sub:'Y para qué usar cada una',items:[
+  {n:'Merrell Moab 3',ok:1,d:'Rutas y caminatas',f:'https://thekit.wolverineworldwide.com/match/media_lookup/MRLW-J00005400-091125-F26-000/?preset=dw-pdp-primary'},
+  {n:'Barefoot Victoria',ok:1,d:'Día a día sentada, yoga y ejercicios',f:'https://www.victoriashoes.com/dw/image/v2/BGDL_PRD/on/demandware.static/-/Sites-victoria-master-catalog/default/dw70e85826/images/large/1186103_80_001.jpg?sw=1000&sh=1070&sm=cut'},
+  {n:'New Balance Propel v4',ok:1,d:'Gimnasio y, más adelante, correr por asfalto',f:BC+'67111/324252/NEW695333_1000_9__01564.1710854054.jpg'},
+  {n:'Salomon Ultra Flow',ok:1,d:'Correr por el campo, cuando toque. No para estar horas de pie'},
+  {n:'Botas cowboy y caña alta',av:1,d:'Solo ratos cortos: punta estrecha y tacón'}]},
+ correr:{t:'Para correr',sub:'Cuando vuelvas a correr. Neutras, horma ancha. De tu guía',items:[
+  {n:'Hoka Clifton 10',p:'~120–160 €',d:'8 mm de tacón. Hay versión ancha',f:BC+'78596/419208/HOK3156_1000_1__21688.1744899556.jpg',u:'https://www.sportsshoes.com/es-es/product/hok3156/hoka-clifton-10-mujer-zapatillas-de-running---ss26'},
+  {n:'Brooks Ghost 16',p:'~150 €',d:'Hay versión ancha (D)',f:BC+'70212/397282/BRO3145_1000_1__11523.1738757984.jpg',u:'https://www.sportsshoes.com/product/bro3145/brooks-ghost-16-women%27s-running-shoes-(d-width)---ss25'},
+  {n:'Topo Athletic Phantom 4',p:'~170 €',d:'La nueva Phantom 3 de tu guía. Puntera muy ancha',f:BC+'83744/458469/TOP33_1000_1__74434.1761657689.jpg',u:'https://www.sportsshoes.com/product/top33/topo-athletic-topo-phantom-4-waterproof-women%27s-running-shoes---aw26'}]}
+};
+function zcard(z){
+ const foto=z.f?`<div class="zft"><img src="${z.f}" alt="" loading="lazy" onerror="this.parentNode.classList.add('zsin');this.remove()"><span>📷</span></div>`:`<div class="zft zsin"><span>📷<br>${z.ok?'Hazle una foto':'Sin foto'}</span></div>`;
+ const tag=z.ok?'<span class="zok2">✓ La tienes</span>':z.av?'<span class="zav2">! Ratos cortos</span>':`<span class="zpr">${z.p}</span>`;
+ const cuerpo=`${foto}<div class="ztx"><b>${z.n}</b>${tag}<small>${z.d}</small>${z.u?'<em>Ver en la tienda ›</em>':''}</div>`;
+ return z.u?`<a class="zc" href="${z.u}" target="_blank" rel="noopener">${cuerpo}</a>`:`<div class="zc">${cuerpo}</div>`}
 function vZapatos(){
- const OK='<span class="zok">✓</span>';
- let h=`<div class="cab"><h1>Zapatos</h1></div>`;
- ZAP.forEach(z=>{
-  h+=`<div class="tarj zap ${z.falta?'zfalta':''}"><div class="zcab"><div><h2>${z.t}</h2>${z.sub?`<div class="sub">${z.sub}</div>`:''}</div>${z.falta?'<span class="chip zchip">Te falta</span>':''}</div>`;
-  if(z.tiene.length)h+=`<div class="zlab">Las tienes</div>`+z.tiene.map(([n,d,av])=>`<div class="zfila">${av?'<span class="zok zav">!</span>':OK}<div><b>${n}</b>${d?`<small>${d}</small>`:''}</div></div>`).join('');
-  if(z.ideas)h+=`<div class="zlab">Ideas</div>`+z.ideas.map(([n,p,d,u])=>`<div class="zfila zidea"><span class="zpt">✦</span><div><b>${n}</b> <span class="zprec">${p}</span><small>${d}</small></div>${u?`<a class="zver" href="${u}" target="_blank" rel="noopener">Ver ›</a>`:''}</div>`).join('');
-  if(z.cambio)h+=`<details class="zmas"><summary>Cuando toque cambiarlas</summary><p>${z.cambio}</p></details>`;
-  if(z.pend)h+=`<p class="zpend">${z.pend}</p>`;
-  h+=`</div>`});
+ const sec=(g,cls)=>`<div class="zsec ${cls||''}"><h2>${g.t}</h2><div class="sub">${g.sub}</div><div class="zg">${g.items.map(zcard).join('')}</div></div>`;
+ let h=`<div class="cab"><h1>Zapatos</h1></div>`+sec(ZAP.falta,'zrosa')+sec(ZAP.tienes)+sec(ZAP.correr);
+ h+=`<div class="zsec"><h2>Ir arreglada</h2><div class="sub">Botines y zapatos más de vestir: aún buscando ideas</div></div>`;
  h+=`<details class="guia"><summary><span style="flex:1"><b>Qué tiene que tener</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Puntera ancha.</li><li>Amortiguación moderada y más bien firme.</li><li>Base ancha y estable.</li><li>Un poco de tacón: 4–8 mm de diferencia talón-punta, para descargar el gemelo.</li><li>Suela que no se doble por la mitad, pero sí en la zona de los dedos.</li><li>Mejor con plantilla extraíble.</li></ol></div></details>`;
  h+=`<details class="guia"><summary><span style="flex:1"><b>Cómo probarlos en la tienda</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Por la tarde, con el pie más hinchado.</li><li>Un dedo de espacio delante del dedo más largo.</li><li>Retuércelos con las manos: si se doblan como un trapo, no valen para muchas horas.</li></ol></div></details>`;
  return h}
