@@ -859,38 +859,20 @@ function vFases(){
    Se actualiza por chat. Fotos enlazadas a la tienda (no se guardan en el repo). */
 const BC='https://cdn11.bigcommerce.com/s-21x65e8kfn/images/stencil/500x500/products/';
 const ZAP={
- falta:{t:'Para tu día a día',sub:'Trabajo, conciertos, festivales y ciudad, sin acabar muerta de pies',items:[
-  {n:'Camper Runner Up',p:'~130 €',d:'Piel, plantilla extraíble y suela ligera. Para el trabajo y la ciudad',f:'https://cloud.camper.com/is/image/JGVzaG9wMDNtYmlnZ3JleSQ=/K200508-041_L.jpg',u:'https://www.camper.com/es_ES/mujer/zapatos/runner/camper-runner_up-K200508-041'},
-  {n:'New Balance 574',p:'~100 €',d:'Clásica de calle, firme y estable. Para todo',f:'https://cl-dam-resizer.ecomm.cencosud.com/unsafe/adaptive-fit-in/792x1068/cl/paris/433562/variant/68c1980d573a8c3bdd076088/images/2f786e76-ac6a-4cde-9ddc-8353d7b6975c/433562-0250-001.jpg',u:'https://www.newbalance.es/es/pd/574/W574V2_LI-FTW-801965.html'},
-  {n:'Skechers Arch Fit Arcade',p:'80 €',d:'Soporte de arco y 2,5 cm de tacón. Para pasear mucho rato',f:'https://images.skechers.com/image;width=800%2Cformat=auto/190057_NVY_DS_HERO_LG',u:'https://www.skechers.es/mujer/calzado/zapatillas/zapatillas-casual/arch-fit-arcade--%C2%A0cord-classic/190057_NVY.html'},
-  {n:'Fluchos Bruni',p:'~75–90 €',d:'Mocasín de piel con 2 cm de tacón. Para ir más arreglada',f:'https://fluchos.es/cdn/shop/files/unnamed_65a73333-18ef-44bb-832c-8539256bad8d.jpg?v=1783044872',u:'https://fluchos.com/products/bruni-f0804-mocasin-azul'},
-  {n:'Hoka Transport 2',p:'~150 €',d:'La más cómoda para festivales: muchas horas de pie',f:BC+'85686/473786/HOK3400_1000_1__53947.1769422928.jpg',u:'https://www.sportsshoes.com/es-es/product/hok3400/hoka-transport-2-zapatillas-para-mujer---ss26'}]},
- arreglada:{t:'Para ir arreglada',sub:'Botines y zapatos de vestir que no te destrozan los pies',items:[
-  {n:'Fluchos Cady',p:'~105 €',d:'Mocasín de charol, 5 cm de tacón ancho. Para el trabajo o una cena',f:'https://fluchos.es/cdn/shop/files/unnamed_36714435-d606-4800-8022-119a12e9c431.jpg?v=1783937531',u:'https://fluchos.com/products/cady-d9772-mocasin-negro'},
-  {n:'Camper Katie',p:'~112 €',d:'Botín negro liso, 5 cm de tacón ancho. Va con todo',f:'https://cloud.camper.com/is/image/JGVzaG9wMDNtYmlnZ3JleSQ=/K400664-001_L.jpg',u:'https://www.camper.com/es_ES/mujer/zapatos/katie/camper-katie-K400664-001'},
-  {n:'Fluchos Fugaz',p:'~124 €',d:'Botín con cordones, 5 cm y plantilla extraíble. Para conciertos',f:'https://fluchos.es/cdn/shop/files/unnamed_c93f17c9-c245-44ec-8187-f668e4599977.jpg?v=1783057784',u:'https://fluchos.com/products/fugaz-f2107-botin-taupe'},
-  {n:'Fluchos Chiara',p:'~105 €',d:'Botín rojo de piel, 5 cm de tacón ancho. Para darle color',f:'https://fluchos.es/cdn/shop/files/unnamed_9f771359-83ac-4c01-9a1e-207f2e833f20.jpg?v=1783056972',u:'https://www.fluchos.com/products/chiara-d9347-botin-rojo'},
-  {n:'Camper Kiara',p:'~132 €',d:'Botín negro, 6 cm de tacón ancho. Para ratos cortos',f:'https://cloud.camper.com/is/image/JGVzaG9wMDNtYmlnZ3JleSQ=/K400708-001_L.jpg',u:'https://www.camper.com/es_ES/mujer/zapatos/kia/camper-kiara-K400708-001'},
-  {n:'Pikolinos Llanes',p:'~140 €',d:'Botín con cordones, 6 cm y plantilla extraíble. Para ratos cortos',f:'https://www.pikolinos.com/on/demandware.static/-/Sites-master-catalog-pikolinos/default/dw5b013948/images/products_new/W7H/8510/R1-W7H-8510_130_Pikolinos_LLANES_CAOBA_full.jpg',u:'https://www.pikolinos.com/es-es/8445442403354.html'}]},
- tienes:{t:'Las tienes',sub:'Y para qué usar cada una',items:[
+ tienes:{t:'Las tuyas',sub:'Y para qué usar cada una',items:[
   {n:'Merrell Moab 3',ok:1,d:'Rutas y caminatas',f:'https://thekit.wolverineworldwide.com/match/media_lookup/MRLW-J00005400-091125-F26-000/?preset=dw-pdp-primary'},
   {n:'Barefoot Victoria',ok:1,d:'Día a día sentada, yoga y ejercicios',f:'https://www.victoriashoes.com/dw/image/v2/BGDL_PRD/on/demandware.static/-/Sites-victoria-master-catalog/default/dw70e85826/images/large/1186103_80_001.jpg?sw=1000&sh=1070&sm=cut'},
   {n:'New Balance Propel v4',ok:1,d:'Gimnasio y, más adelante, correr por asfalto',f:BC+'67111/324252/NEW695333_1000_9__01564.1710854054.jpg'},
-  {n:'Salomon Ultra Flow',ok:1,d:'Correr por el campo, cuando toque. No para estar horas de pie'},
-  {n:'Botas cowboy y caña alta',av:1,d:'Solo ratos cortos: punta estrecha y tacón'}]},
- correr:{t:'Para correr',sub:'Cuando vuelvas a correr. Neutras, horma ancha. De tu guía',items:[
-  {n:'Hoka Clifton 10',p:'~120–160 €',d:'8 mm de tacón. Hay versión ancha',f:BC+'78596/419208/HOK3156_1000_1__21688.1744899556.jpg',u:'https://www.sportsshoes.com/es-es/product/hok3156/hoka-clifton-10-mujer-zapatillas-de-running---ss26'},
-  {n:'Brooks Ghost 16',p:'~150 €',d:'Hay versión ancha (D)',f:BC+'70212/397282/BRO3145_1000_1__11523.1738757984.jpg',u:'https://www.sportsshoes.com/product/bro3145/brooks-ghost-16-women%27s-running-shoes-(d-width)---ss25'},
-  {n:'Topo Athletic Phantom 4',p:'~170 €',d:'La nueva Phantom 3 de tu guía. Puntera muy ancha',f:BC+'83744/458469/TOP33_1000_1__74434.1761657689.jpg',u:'https://www.sportsshoes.com/product/top33/topo-athletic-topo-phantom-4-waterproof-women%27s-running-shoes---aw26'}]}
+  {n:'Salomon Ultra Flow',ok:1,d:'Correr por el campo, cuando toque. No para estar horas de pie'}]}
 };
 function zcard(z){
  const foto=z.f?`<div class="zft"><img src="${z.f}" alt="" loading="lazy" onerror="this.parentNode.classList.add('zsin');this.remove()"><span>📷</span></div>`:`<div class="zft zsin"><span>📷<br>${z.ok?'Hazle una foto':'Sin foto'}</span></div>`;
- const tag=z.ok?'<span class="zok2">✓ La tienes</span>':z.av?'<span class="zav2">! Ratos cortos</span>':`<span class="zpr">${z.p}</span>`;
+ const tag=z.ok?'':z.av?'<span class="zav2">! Ratos cortos</span>':`<span class="zpr">${z.p}</span>`;
  const cuerpo=`${foto}<div class="ztx"><b>${z.n}</b>${tag}<small>${z.d}</small>${z.u?'<em>Ver en la tienda ›</em>':''}</div>`;
  return z.u?`<a class="zc" href="${z.u}" target="_blank" rel="noopener">${cuerpo}</a>`:`<div class="zc">${cuerpo}</div>`}
 function vZapatos(){
  const sec=(g,cls)=>`<div class="zsec ${cls||''}"><h2>${g.t}</h2><div class="sub">${g.sub}</div><div class="zg">${g.items.map(zcard).join('')}</div></div>`;
- let h=`<div class="cab"><h1>Zapatos</h1></div>`+sec(ZAP.falta,'zrosa')+sec(ZAP.arreglada)+sec(ZAP.tienes)+sec(ZAP.correr);
+ let h=`<div class="cab"><h1>Zapatos</h1></div>`+sec(ZAP.tienes);
  h+=`<details class="guia"><summary><span style="flex:1"><b>Qué tiene que tener</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Puntera ancha.</li><li>Amortiguación moderada y más bien firme.</li><li>Base ancha y estable.</li><li>Un poco de tacón: 4–8 mm de diferencia talón-punta, para descargar el gemelo.</li><li>Suela que no se doble por la mitad, pero sí en la zona de los dedos.</li><li>Mejor con plantilla extraíble.</li></ol></div></details>`;
  h+=`<details class="guia"><summary><span style="flex:1"><b>Cómo probarlos en la tienda</b></span><span class="fl">›</span></summary><div class="gc"><ol class="gol"><li>Por la tarde, con el pie más hinchado.</li><li>Un dedo de espacio delante del dedo más largo.</li><li>Retuércelos con las manos: si se doblan como un trapo, no valen para muchas horas.</li></ol></div></details>`;
  return h}
